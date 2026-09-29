@@ -1,4 +1,4 @@
-# Architecture
+# Architecture (latency < 500ms )
 
 ```text
                 WebRTC (WHIP)
@@ -18,6 +18,13 @@
              | Viewer  |          | Viewer  |    ...   | Viewer  |
              +---------+          +---------+          +---------+
 ```
+
+## Demo
+Here is a cool demonstration of the feature:
+
+[Watch the full demo video](https://www.youtube.com/watch?v=8i2QtYK9xzw)
+
+![ll-hls demo gif](./demo/demo.gif)
 
 ## Flow
 
